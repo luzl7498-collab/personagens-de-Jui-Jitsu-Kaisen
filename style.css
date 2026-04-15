@@ -1,0 +1,15 @@
+body {
+  text-align: center;
+  font-family: Arial;
+}
+
+.galeria {
+  display: grid;
+  grid-template-columns: repeat(2, 100px);
+  gap: 10px;
+  justify-content: center;
+}
+
+img {
+  cursor: pointer;
+}
